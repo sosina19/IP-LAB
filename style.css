@@ -1,0 +1,153 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-image: url("car.png");
+    color: white;
+}
+    
+.menu{
+   
+    display: flex;
+    justify-content: right;
+  background-color: transparent;
+  padding: 10px;
+  gap: 20px;
+   
+
+}
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    margin-right: 50px;
+}
+h1{
+    text-align: center;
+   
+
+}
+.menu a:hover{
+    background-color: #84b4e0;
+    border-radius: 5px;
+    color: black;
+}
+.b{
+    border: 2px solid #84b4e0;
+    border-radius: 5px;
+    background-color: transparent;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}
+.b:hover{
+    background-color: #84b4e0;
+    color: black;
+}
+
+
+.menu a, summary {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    list-style: none;
+}
+
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    background: black;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    min-width: 200px;
+}
+
+.dropdown-content a {
+    padding: 8px;
+}
+
+.dropdown-content a:hover {
+    background-color: transparent;
+    color: rgb(128, 128, 207);
+}
+.login-form{
+    width: 300px;
+    height: 300px;
+    margin-top: 300px;
+    margin-left: 300px;
+    background-color: rgb(126, 124, 117);
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+input{
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 10px;
+}
+.btn{
+    background-color: rgb(50, 50, 221);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 50px;
+    padding: 5px;
+    margin-left: 1px;
+    
+}
+.btn:hover{
+    background-color: rgb(40, 40, 59);
+}
+.user{
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+.s a{
+    color: rgb(50, 48, 145);
+    text-decoration: none;
+    font-size: 15px;
+
+}
+.btnn{
+    background-color: rgb(50, 50, 221);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100px;
+    padding: 10px;
+    margin-top: 20px;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: black;
+  top: 100%;
+  left: 0;
+  min-width: 150px;
+}
+
+.dropdown-content li a {
+  padding: 12px;
+}
+
+/* show dropdown when hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
